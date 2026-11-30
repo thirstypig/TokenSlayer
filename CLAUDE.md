@@ -8,6 +8,10 @@ owner's working agreement; leave it out of any change offered upstream.
 `CONTRIBUTING.md` is the upstream project's contributor guide and stays authoritative for how
 code is built, tested and laid out. Where a rule below conflicts with it, a note says which wins.
 
+## Status handoff
+
+At the end of every session where anything changed (code, decisions, or plans), update STATUS.md: bump Last updated, rewrite the TL;DR, move finished items to Shipped recently, and refresh In progress / Next up / Needs Jimmy. Commit it with the session's other changes and push. Never put secrets, API keys, env values, passwords, or client/patient personal details in STATUS.md. Assume this file is public.
+
 # Vibe Coding Playbook (added 2026-11-30)
 
 ## Project
